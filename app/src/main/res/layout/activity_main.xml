@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:clipToPadding="false"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name"
+            android:textColor="@color/text"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/tagline"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp" />
+
+        <!-- Permissions -->
+        <LinearLayout
+            style="@style/Card"
+            android:layout_marginTop="16dp">
+
+            <TextView
+                style="@style/CardTitle"
+                android:text="@string/section_permissions" />
+
+            <TextView
+                android:id="@+id/status_overlay"
+                style="@style/StatusText" />
+
+            <Button
+                android:id="@+id/btn_overlay"
+                style="@style/SmallButton"
+                android:text="@string/btn_overlay" />
+
+            <TextView
+                android:id="@+id/status_notif"
+                style="@style/StatusText" />
+
+            <Button
+                android:id="@+id/btn_notif"
+                style="@style/SmallButton"
+                android:text="@string/btn_notif" />
+
+            <TextView
+                android:id="@+id/status_a11y"
+                style="@style/StatusText" />
+
+            <Button
+                android:id="@+id/btn_a11y"
+                style="@style/SmallButton"
+                android:text="@string/btn_a11y" />
+
+            <Button
+                android:id="@+id/btn_app_info"
+                style="@style/SmallButton"
+                android:text="@string/btn_app_info" />
+        </LinearLayout>
+
+        <!-- Control -->
+        <LinearLayout
+            style="@style/Card"
+            android:layout_marginTop="12dp">
+
+            <TextView
+                style="@style/CardTitle"
+                android:text="@string/section_control" />
+
+            <Switch
+                android:id="@+id/switch_enable"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:text="@string/switch_enable"
+                android:textColor="@color/text"
+                android:textSize="16sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btn_start"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/btn_start" />
+
+                <Button
+                    android:id="@+id/btn_stop"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/btn_stop" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Appearance -->
+        <LinearLayout
+            style="@style/Card"
+            android:layout_marginTop="12dp">
+
+            <TextView
+                style="@style/CardTitle"
+                android:text="@string/section_appearance" />
+
+            <TextView
+                android:id="@+id/label_size"
+                style="@style/StatusText" />
+
+            <SeekBar
+                android:id="@+id/seek_size"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="40dp" />
+
+            <TextView
+                android:id="@+id/label_alpha"
+                style="@style/StatusText" />
+
+            <SeekBar
+                android:id="@+id/seek_alpha"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="40dp" />
+        </LinearLayout>
+
+        <!-- Tap behaviour -->
+        <LinearLayout
+            style="@style/Card"
+            android:layout_marginTop="12dp">
+
+            <TextView
+                style="@style/CardTitle"
+                android:text="@string/section_mode" />
+
+            <RadioGroup
+                android:id="@+id/radio_mode"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:id="@+id/radio_panel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                    android:text="@string/mode_panel"
+                    android:textColor="@color/text" />
+
+                <RadioButton
+                    android:id="@+id/radio_focus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                    android:text="@string/mode_focus"
+                    android:textColor="@color/text" />
+            </RadioGroup>
+        </LinearLayout>
+
+        <!-- Test -->
+        <LinearLayout
+            style="@style/Card"
+            android:layout_marginTop="12dp">
+
+            <TextView
+                style="@style/CardTitle"
+                android:text="@string/section_test" />
+
+            <EditText
+                android:id="@+id/test_edit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/test_hint"
+                android:importantForAutofill="no"
+                android:inputType="text"
+                android:minHeight="48dp"
+                android:textColor="@color/text"
+                android:textColorHint="@color/text_secondary" />
+
+            <Button
+                android:id="@+id/btn_test"
+                style="@style/SmallButton"
+                android:text="@string/btn_test" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="@string/test_note"
+                android:textColor="@color/text_secondary"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- Instructions -->
+        <LinearLayout
+            style="@style/Card"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="24dp">
+
+            <TextView
+                style="@style/CardTitle"
+                android:text="@string/section_help" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="3dp"
+                android:text="@string/instructions"
+                android:textColor="@color/text"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Floating Keyboard</string>
+    <string name="tagline">A floating ball that opens your normal keyboard over other apps.</string>
+
+    <string name="section_permissions">Permissions</string>
+    <string name="section_control">Floating ball</string>
+    <string name="section_appearance">Appearance</string>
+    <string name="section_mode">When I tap the ball</string>
+    <string name="section_test">Keyboard test</string>
+    <string name="section_help">How to set up</string>
+
+    <string name="status_overlay">Display over other apps: %1$s</string>
+    <string name="status_notif">Notifications: %1$s</string>
+    <string name="status_a11y">Accessibility service (optional): %1$s</string>
+    <string name="granted">Granted</string>
+    <string name="not_granted">Not granted</string>
+
+    <string name="btn_overlay">Grant overlay permission</string>
+    <string name="btn_notif">Grant notification permission</string>
+    <string name="btn_a11y">Open accessibility settings</string>
+    <string name="btn_app_info">Open app info (restricted settings)</string>
+
+    <string name="switch_enable">Show floating ball</string>
+    <string name="btn_start">Start service</string>
+    <string name="btn_stop">Stop service</string>
+
+    <string name="size_label">Ball size: %1$d dp</string>
+    <string name="alpha_label">Opacity: %1$d%%</string>
+
+    <string name="mode_panel">Open a text box with my keyboard (works over any app)</string>
+    <string name="mode_focus">Try to focus a text field in the current app first (needs accessibility)</string>
+
+    <string name="test_hint">Tap Show keyboard, then type here</string>
+    <string name="btn_test">Show keyboard</string>
+    <string name="test_note">This test only works inside this app. It proves your default keyboard can be opened by code when a text field has focus.</string>
+
+    <string name="panel_hint">Type here</string>
+    <string name="panel_send">Send</string>
+    <string name="panel_close">X</string>
+
+    <string name="toast_cannot_start">Android did not allow the service to start. Open the app and try again.</string>
+    <string name="toast_need_overlay">Turn on \"Display over other apps\" for Floating Keyboard first.</string>
+    <string name="toast_sent">Text sent to the other app</string>
+    <string name="toast_copied">No text field found in the other app. Text copied to clipboard instead.</string>
+
+    <string name="ball_description">Open keyboard</string>
+    <string name="channel_name">Floating ball</string>
+    <string name="notif_title">Floating Keyboard is on</string>
+    <string name="notif_text">Tap the ball to open the keyboard.</string>
+    <string name="notif_action_keyboard">Keyboard</string>
+    <string name="notif_action_hide">Hide ball</string>
+
+    <string name="tile_label">Floating Keyboard</string>
+
+    <string name="a11y_service_label">Floating Keyboard text helper</string>
+    <string name="a11y_description">Optional. Lets the floating ball put typed text into the text field of the app you are using, or focus a text field so your keyboard opens. It does not read or store your screen content.</string>
+
+    <string name="instructions">1. Tap \"Grant overlay permission\" and allow Floating Keyboard to display over other apps.\n\n2. Tap \"Grant notification permission\" so the ball\'s notification (with Hide ball) is visible.\n\n3. Turn on \"Show floating ball\". Drag the ball anywhere. Tap it to open a text box and your normal keyboard.\n\n4. Optional: to send typed text into the other app, enable the accessibility service. If the switch is greyed out on Android 13 or newer, tap \"Open app info\", open the three-dot menu, choose \"Allow restricted settings\", then try again.\n\n5. Add the Floating Keyboard tile to Quick Settings: swipe down twice, tap the pencil icon, and drag the tile into your panel.\n\nLimits: Android only shows a keyboard for a window that has a text field. Games with their own text input may not receive text from the panel. In that case use the clipboard copy and paste it, or the game\'s own text box.</string>
+</resources>
